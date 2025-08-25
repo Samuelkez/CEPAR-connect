@@ -1,0 +1,76 @@
+ion-content {
+  --background: #a9c6c2;
+}
+
+.horario-item {
+  --padding-start: 16px;
+  --padding-end: 16px;
+  --inner-padding-end: 0;
+  margin: 10px;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.horario-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.horario-header h2 {
+  margin: 0;
+  font-size: 1.2em;
+  font-weight: 600;
+  color: var(--ion-color-dark);
+}
+
+.horario-acoes {
+  display: flex;
+  gap: 8px;
+}
+
+.horario-info {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.info-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--ion-color-medium);
+}
+
+.info-item ion-icon {
+  font-size: 20px;
+  color: #086c2c;
+}
+
+ion-fab-button {
+  --background: #086c2c;
+  --background-activated: #064d1f;
+}
+
+ion-modal ion-content {
+  --background: var(--ion-color-light);
+}
+
+ion-modal ion-item {
+  --background: var(--ion-color-light);
+  --border-color: var(--ion-color-light-shade);
+  margin-bottom: 16px;
+}
+
+ion-modal ion-input,
+ion-modal ion-select {
+  --background: var(--ion-color-light);
+  --padding-start: 0;
+  --padding-end: 0;
+  margin-top: 8px;
+}
+
+ion-modal ion-button {
+  margin: 20px 0;
+}

@@ -1,0 +1,62 @@
+ion-card {
+  margin: 16px;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+ion-card-header {
+  padding: 16px;
+}
+
+ion-card-title {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #086c2c;
+}
+
+ion-card-subtitle {
+  font-size: 0.9rem;
+  color: #666;
+  margin-top: 8px;
+}
+
+ion-card-content {
+  padding: 16px;
+}
+
+ion-card-content p {
+  margin: 0;
+  line-height: 1.5;
+  color: #333;
+}
+
+.prioridade {
+  display: inline-block;
+  padding: 4px 8px;
+  border-radius: 4px;
+  margin-top: 16px;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+.prioridade.baixa {
+  background-color: #e8f5e9;
+  color: #2e7d32;
+}
+
+.prioridade.media {
+  background-color: #fff3e0;
+  color: #ef6c00;
+}
+
+.prioridade.alta {
+  background-color: #ffebee;
+  color: #c62828;
+}
+
+@media (min-width: 768px) {
+  ion-card {
+    max-width: 800px;
+    margin: 24px auto;
+  }
+} 

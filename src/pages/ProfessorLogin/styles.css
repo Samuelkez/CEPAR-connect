@@ -1,0 +1,497 @@
+/* Estilos para tela de login de professor */
+body, html {
+  background: #fff !important;
+}
+
+ion-content {
+  --background: #fff !important;
+}
+
+.login-content {
+  min-height: 100vh !important;
+  display: flex !important;
+  align-items: flex-start !important;
+  justify-content: center !important;
+  background: linear-gradient(135deg, #e0f7ef 0%, #d0e6ff 100%) !important;
+  position: relative !important;
+  overflow: hidden !important;
+  padding-top: 7vh !important;
+}
+
+.background-svg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  z-index: 0;
+  pointer-events: none;
+  opacity: 0.18;
+}
+
+.login-container {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  justify-content: flex-start !important;
+  min-height: 60vh !important;
+  width: 100% !important;
+  padding: 0 !important;
+  margin: 0 auto !important;
+  background: transparent !important;
+  position: relative !important;
+  z-index: 1 !important;
+}
+
+.login-container h1 {
+  color: #086c2c;
+  margin-bottom: 30px;
+  font-size: 24px;
+  font-weight: 600;
+}
+
+.login-box {
+  width: 100%;
+  max-width: 290px;
+  padding: 18px 16px 16px 16px;
+  background: #fff;
+  border-radius: 28px;
+  box-shadow: 0 2px 10px rgba(24, 128, 56, 0.10);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 38px;
+}
+
+.login-box h2 {
+  color: #188038;
+  font-size: 1.3rem;
+  font-weight: 700;
+  margin-bottom: 8px;
+  text-align: center;
+}
+
+.login-subtitle {
+  color: #666;
+  font-size: 0.9rem;
+  margin-bottom: 24px;
+  text-align: center;
+}
+
+.login-input-group {
+  width: 100%;
+  margin-bottom: 16px;
+}
+
+.input-icon-wrapper {
+  display: flex;
+  align-items: center;
+  background: #f5f5f5;
+  border-radius: 8px;
+  padding: 0 12px;
+  margin-top: 4px;
+}
+
+.input-icon {
+  color: #086c2c;
+  font-size: 1.2rem;
+  margin-right: 8px;
+}
+
+.login-input {
+  --padding-start: 0;
+  --padding-end: 0;
+  --padding-top: 12px;
+  --padding-bottom: 12px;
+  --background: transparent;
+  --color: #222;
+  font-size: 0.98rem;
+}
+
+.forgot-password-link {
+  width: 100%;
+  text-align: right;
+  margin: 8px 0 16px;
+}
+
+.forgot-password-link a {
+  color: #086c2c;
+  font-size: 0.85rem;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.forgot-password-link a:hover {
+  text-decoration: underline;
+}
+
+.login-btn {
+  --background: #086c2c;
+  --background-hover: #064d1f;
+  --background-activated: #064d1f;
+  --border-radius: 8px;
+  --padding-top: 16px;
+  --padding-bottom: 16px;
+  font-weight: 600;
+  margin-top: 8px;
+}
+
+ion-text[color="danger"] {
+  margin: 8px 0;
+  font-size: 0.9rem;
+}
+
+ion-text[color="danger"] p {
+  margin: 0;
+  text-align: center;
+}
+
+ion-loading {
+  --background: rgba(0, 0, 0, 0.5);
+  --spinner-color: #086c2c;
+}
+
+ion-toast {
+  --background: #086c2c;
+  --color: white;
+  --border-radius: 8px;
+  --box-shadow: 0 2px 8px rgba(24, 128, 56, 0.2);
+}
+
+@media (min-width: 768px) {
+  .login-box {
+    max-width: 400px;
+  }
+}
+
+ion-toolbar {
+  --background: #006d2b;
+  --color: white;
+}
+
+ion-back-button {
+  --color: white;
+}
+
+.login-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  padding: 20px;
+  background: white;
+}
+
+.login-box {
+  width: 100%;
+  max-width: 400px;
+  text-align: center;
+}
+
+.login-box h1 {
+  color: #086c2c;
+  margin-bottom: 10px;
+  font-size: 24px;
+}
+
+.login-box p {
+  color: #666;
+  margin-bottom: 30px;
+}
+
+.form-group {
+  margin-top: 2rem;
+}
+
+.custom-item {
+  --background: white;
+  --border-color: #086c2c;
+  --border-radius: 4px;
+  --border-style: solid;
+  --border-width: 1px;
+  --padding-start: 1rem;
+  --padding-end: 1rem;
+  --inner-padding-end: 0;
+  margin-bottom: 1.5rem;
+  box-shadow: none;
+}
+
+.custom-item.item-has-focus {
+  --border-color: #086c2c;
+  --border-width: 2px;
+  --highlight-height: 0;
+}
+
+.custom-icon {
+  color: #086c2c;
+  font-size: 1.2rem;
+  margin-right: 8px;
+}
+
+ion-label {
+  --color: #086c2c;
+  font-weight: 500;
+}
+
+.forgot-password {
+  text-align: right;
+  margin: 8px 0;
+}
+
+.forgot-password ion-button {
+  --color: #ffffff;
+  font-weight: 500;
+  text-decoration: underline;
+  font-size: 0.85rem;
+}
+
+.forgot-password ion-button:hover {
+  --color: #064d1f;
+}
+
+.login-button {
+  margin-top: 20px;
+}
+
+.login-form {
+  max-width: 400px;
+  margin: 20px auto;
+  padding: 20px;
+}
+
+ion-item {
+  --padding-start: 0;
+  --background: transparent;
+  margin-bottom: 16px;
+}
+
+ion-input {
+  --padding-start: 16px;
+  --padding-end: 16px;
+  --padding-top: 16px;
+  --padding-bottom: 16px;
+  --background: #f5f5f5;
+  border-radius: 8px;
+}
+
+ion-button {
+  --background: #086c2c;
+  --background-hover: #064d1f;
+  --color: white;
+  --border-radius: 8px;
+  --padding-top: 16px;
+  --padding-bottom: 16px;
+}
+
+ion-button[fill="clear"] {
+  --color: #086c2c;
+}
+
+ion-content {
+  --background: white;
+}
+
+ion-content::part(background) {
+  background: white;
+}
+
+.form-group ion-icon {
+  font-size: 1.2rem;
+  color: #086c2c;
+}
+
+.auth-buttons {
+  display: flex;
+  justify-content: space-between;
+  margin: 30px 0;
+  padding: 0 10px;
+}
+
+.auth-buttons ion-button {
+  --color: white;
+  font-weight: 500;
+  font-size: 0.9rem;
+  text-transform: none;
+  margin: 0 5px;
+  --background: #086c2c;
+  height: 35px;
+}
+
+.auth-buttons ion-button:hover {
+  --color: white;
+  --background: #064d1f;
+}
+
+/* Estilos gerais */
+.login-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  padding: 20px;
+}
+
+.login-box {
+  width: 100%;
+  max-width: 400px;
+  text-align: center;
+}
+
+.login-box h1 {
+  color: #086c2c;
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+}
+
+.login-box p {
+  color: #666;
+  margin-bottom: 2rem;
+}
+
+/* Estilos dos inputs */
+ion-item {
+  --padding-start: 0;
+  --background: transparent;
+  margin-bottom: 16px;
+}
+
+ion-input {
+  --padding-start: 16px;
+  --padding-end: 16px;
+  --padding-top: 16px;
+  --padding-bottom: 16px;
+  --background: #f5f5f5;
+  border-radius: 8px;
+}
+
+/* Estilos dos botões */
+.auth-buttons {
+  display: flex;
+  justify-content: space-between;
+  margin: 16px 0;
+}
+
+ion-button {
+  --background: #086c2c;
+  --color: white;
+}
+
+ion-button[fill="clear"] {
+  --color: #086c2c;
+}
+
+.login-button {
+  margin-top: 20px;
+}
+
+/* Estilos do loading e toast */
+ion-loading {
+  --background: rgba(0, 0, 0, 0.8);
+  --spinner-color: #086c2c;
+}
+
+ion-toast {
+  --background: #086c2c;
+  --color: white;
+}
+
+/* Estilos do modal */
+.modal-wrapper {
+  background: white;
+  height: 100%;
+  width: 100%;
+  max-width: 600px;
+  margin: 0 auto;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+}
+
+.modal-header {
+  background: #086c2c;
+  color: white;
+  padding: 1rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.modal-header h2 {
+  margin: 0;
+  font-size: 1.2rem;
+}
+
+.modal-content {
+  padding: 20px;
+  overflow-y: auto;
+  flex: 1;
+}
+
+.modal-content ion-item {
+  --background: transparent;
+  --border-color: #ccc;
+  --border-width: 1px;
+  --border-style: solid;
+  --padding-start: 16px;
+  --padding-end: 16px;
+  --min-height: 65px;
+  margin-bottom: 16px;
+  border-radius: 8px;
+}
+
+.modal-content ion-item ion-label {
+  position: relative;
+  top: 0;
+  margin-bottom: 8px;
+  font-size: 0.9rem;
+  color: #666;
+}
+
+.modal-content ion-input {
+  --padding-start: 0;
+  --padding-end: 0;
+  --padding-top: 8px;
+  --padding-bottom: 8px;
+  --background: transparent;
+  font-size: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  margin-top: 20px;
+  height: 40px;
+}
+
+.error-message {
+  color: var(--ion-color-danger);
+  text-align: center;
+  margin: 10px 0;
+  font-size: 0.9em;
+}
+
+.submit-button {
+  margin-top: 20px;
+  --background: #086c2c;
+  --color: white;
+  height: 48px;
+  font-weight: 600;
+}
+
+/* Ajustes específicos para os inputs */
+ion-item.item-has-focus {
+  --highlight-height: 0;
+}
+
+ion-item.item-has-value ion-label,
+ion-item.item-has-focus ion-label {
+  color: #086c2c !important;
+}
+
+.modal-header ion-button {
+  --color: white !important;
+}
+
+.modal-header ion-icon {
+  color: white;
+  font-size: 24px;
+}

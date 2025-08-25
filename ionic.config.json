@@ -1,0 +1,7 @@
+{
+  "name": "cepar-connect",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "react"
+} 

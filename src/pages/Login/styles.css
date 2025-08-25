@@ -1,0 +1,110 @@
+/* Removido background branco do body para permitir SVG */
+
+.login-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  padding: 20px;
+}
+
+.login-container h1 {
+  color: #086c2c;
+  margin-bottom: 40px;
+  text-align: center;
+}
+
+.login-options {
+  width: 100%;
+  max-width: 400px;
+}
+
+.login-options ion-button {
+  margin-bottom: 16px;
+  --background: #086c2c;
+  --background-hover: #064d1f;
+  --background-activated: #064d1f;
+}
+
+@media (min-width: 768px) {
+  .login-options {
+    max-width: 500px;
+  }
+}
+
+.login-home-content {
+  min-height: 100vh;
+  position: relative;
+  overflow: hidden;
+}
+
+.background-svg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  z-index: 0;
+  pointer-events: none;
+  opacity: 0.18;
+}
+
+.login-home-container {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  margin-top: 40px;
+}
+
+.login-logo {
+  width: 230px;
+  max-width: 98vw;
+  margin-bottom: 32px;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.login-home-options {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 18px;
+  width: 100%;
+}
+
+.icon-button {
+  background: #fff;
+  border-radius: 50%;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  width: 56px;
+  height: 56px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 4px;
+}
+
+.role-icon {
+  font-size: 2rem;
+  color: #08712c;
+}
+
+.role-button {
+  --background: #08712c;
+  --background-hover: #06591f;
+  --background-activated: #06591f;
+  --border-radius: 16px;
+  font-weight: 600;
+  font-size: 1rem;
+  margin-bottom: 8px;
+  width: 200px;
+}
+
+ion-content.login-home-content {
+  /* Removido background branco para permitir SVG */
+} 

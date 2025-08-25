@@ -1,0 +1,141 @@
+ion-content {
+  --background: #ffffff;
+}
+
+.justificativas-container {
+  max-width: 700px;
+  margin: 48px auto 0 auto;
+  width: 100%;
+}
+
+ion-list {
+  background: transparent !important;
+  width: 100%;
+  padding: 0;
+}
+
+.justificativa-item {
+  width: 100%;
+  border-radius: 16px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  --background: #f7f8fa !important;
+  --border-color: #e0e0e0 !important;
+  border: 2px solid #f7f8fa;
+  margin-bottom: 24px;
+  box-sizing: border-box;
+}
+
+.justificativa-actions {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 24px;
+  margin: 0 0 0 16px;
+}
+
+.action-btn {
+  --background: transparent !important;
+  --box-shadow: none !important;
+  margin: 0;
+  padding: 0;
+  min-width: 40px;
+  min-height: 40px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.edit-icon, .delete-icon {
+  color: #17803e !important;
+  font-size: 28px !important;
+}
+
+.justificativa-header {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+
+.aluno-nome {
+  font-size: 1.1em;
+  font-weight: 600;
+  color: #222;
+}
+
+.status-badge {
+  padding: 4px 14px;
+  border-radius: 12px;
+  font-size: 0.95em;
+  font-weight: 500;
+  color: #fff;
+  margin-left: 12px;
+  text-transform: capitalize;
+}
+.status-aprovada {
+  background: #17803e;
+}
+.status-pendente {
+  background: #f7b500;
+  color: #222;
+}
+.status-rejeitada {
+  background: #e74c3c;
+}
+
+.justificativa-info {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 18px;
+  font-size: 1em;
+  color: #444;
+}
+
+.motivo {
+  font-weight: 400;
+}
+
+.data {
+  font-size: 0.95em;
+  color: #888;
+}
+
+.justificativa-acoes {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  margin-top: 16px;
+}
+
+ion-modal ion-content {
+  --background: var(--ion-color-light);
+}
+
+ion-modal ion-item {
+  --background: var(--ion-color-light);
+  --border-color: var(--ion-color-light-shade);
+  margin-bottom: 16px;
+}
+
+ion-modal ion-select,
+ion-modal ion-textarea {
+  --background: var(--ion-color-light);
+  --padding-start: 0;
+  --padding-end: 0;
+  margin-top: 8px;
+}
+
+ion-modal ion-button {
+  margin: 20px 0;
+}
+
+.justificativa-label {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}

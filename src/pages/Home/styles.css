@@ -1,0 +1,457 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  max-width: 100vw;
+  padding: 0;
+  margin: 0;
+  background: transparent;
+  position: relative;
+  z-index: 2;
+  min-height: 100dvh;
+  height: 100dvh;
+  border: 4px solid green !important;
+}
+
+.top-logo-container {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+}
+
+.top-logo {
+  width: 250px;
+  height: auto;
+  display: inline-block;
+  margin: 0 auto;
+  margin-bottom: 0;
+}
+
+.logo-container {
+  margin-top: 40px;
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.logo {
+  width: 40px;
+  height: auto;
+}
+
+.logo-circle {
+  width: 200px;
+  height: 200px;
+  background-color: #006400;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.logo-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: white;
+}
+
+.logo-text {
+  font-size: 3rem;
+  font-weight: bold;
+  line-height: 1;
+  margin-bottom: -10px;
+}
+
+.logo-text-conect {
+  font-size: 2rem;
+  font-weight: bold;
+  letter-spacing: 2px;
+  margin-bottom: 10px;
+}
+
+.logo-icon {
+  display: flex;
+  gap: 5px;
+  margin-top: 5px;
+}
+
+.person-icon {
+  width: 15px;
+  height: 15px;
+  border: 2px solid white;
+  border-radius: 50%;
+  position: relative;
+}
+
+.person-icon::after {
+  content: '';
+  position: absolute;
+  width: 25px;
+  height: 12px;
+  border: 2px solid white;
+  border-radius: 15px 15px 0 0;
+  bottom: -8px;
+  left: -7px;
+}
+
+.title {
+  font-size: 2.5rem;
+  color: #4caf50;
+  margin-bottom: 3rem;
+  text-align: center;
+}
+
+.buttons-container {
+  width: 100%;
+  max-width: 300px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  align-items: center;
+  margin: 0;
+}
+
+.button-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  transform: scale(0.9);
+}
+
+.icon-button {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background-color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 5px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  border: 1px solid #e0e0e0;
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+.icon-button:hover {
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
+  transform: translateY(-2px);
+}
+
+.role-icon {
+  font-size: 30px;
+  color: #006400;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 30px;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.role-button {
+  --color: #ffffff;
+  font-size: 16px;
+  text-transform: none;
+  font-weight: 500;
+  margin: 0;
+  background-color: #086c2c;
+  border-radius: 20px;
+  padding: 5px 20px;
+  width: 150px;
+  color: #ffffff;
+}
+
+.role-button::part(native) {
+  padding: 5px 20px;
+  background-color: #086c2c;
+  border-radius: 20px;
+  color: #ffffff;
+}
+
+ion-content {
+  --background: #d7dbdb;
+  --overflow: hidden;
+}
+
+.home-content {
+  min-height: 100dvh;
+  height: 100dvh;
+  width: 100vw;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: transparent !important;
+  position: relative;
+  overflow: hidden;
+}
+
+ion-content.home-content {
+  --background: transparent !important;
+  background: transparent !important;
+  position: relative !important;
+}
+
+.welcome-section {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.welcome-section h1 {
+  color: #333;
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+}
+
+.welcome-section p {
+  color: #666;
+  font-size: 1.1rem;
+}
+
+.access-card {
+  margin-bottom: 1rem;
+  border-radius: 10px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.access-card:hover {
+  transform: translateY(-2px);
+}
+
+ion-card-header {
+  background: #ffffff;
+}
+
+ion-card-title {
+  font-size: 1.3rem;
+  color: #333;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+ion-icon {
+  font-size: 1.5rem;
+  color: #4CAF50;
+}
+
+ion-card-content {
+  padding: 1rem;
+  color: #666;
+  font-size: 1rem;                
+}
+
+@media (min-width: 768px) {
+  .welcome-section {
+    margin-top: 2rem;
+  }
+
+  .access-card {
+    margin: 1.5rem auto;
+    max-width: 500px;
+  }
+}
+
+.login-button {
+  --border-radius: 10px;
+  --padding-start: 20px;
+  --padding-end: 20px;
+  height: 50px;
+  font-size: 1.1rem;
+  text-transform: none;
+  margin: 10px 0;
+}
+
+.iconect-logo {
+  width: 150px;
+  height: auto;
+  filter: brightness(0) invert(1);
+}
+
+@media (max-width: 600px) {
+  .home-content {
+    min-height: 100dvh !important;
+    height: 100dvh !important;
+    width: 100vw !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    overflow: hidden !important;
+  }
+  .container {
+    min-height: 100dvh !important;
+    height: 100dvh !important;
+    width: 100vw !important;
+    justify-content: center !important;
+    align-items: center !important;
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+  .buttons-container {
+    margin: 0 !important;
+    gap: 10px !important;
+  }
+
+  .top-logo-container {
+    margin-top: 8px !important;
+    margin-bottom: 0 !important;
+    padding: 0 !important;
+    position: relative !important;
+    top: 0 !important;
+    left: 0;
+    right: 0;
+    width: 100%;
+    z-index: 2;
+    display: flex;
+    justify-content: center;
+  }
+
+  .top-logo {
+    max-width: 24vw;
+    width: 32px;
+    margin-bottom: 0 !important;
+    display: block;
+  }
+
+  .button-wrapper {
+    margin: 0 !important;
+    gap: 4px !important;
+    transform: scale(0.9);
+  }
+
+  .role-button {
+    width: 100%;
+    font-size: 0.7rem !important;
+    padding: 2px 0 !important;
+    min-width: 0 !important;
+    max-width: 90px !important;
+    border-radius: 10px !important;
+    margin: 0 !important;
+  }
+
+  .icon-button {
+    width: 16px !important;
+    height: 16px !important;
+    margin: 0 !important;
+  }
+
+  .role-icon {
+    font-size: 8px !important;
+    width: 8px !important;
+    height: 8px !important;
+  }
+
+  body, html {
+    height: 100vh !important;
+    min-height: 100vh !important;
+    overflow: hidden !important;
+  }
+
+  .background-svg {
+    position: fixed !important;
+    top: 0 !important;
+    left: 0 !important;
+    width: 100vw !important;
+    height: 100vh !important;
+    min-width: 100vw !important;
+    min-height: 100vh !important;
+    max-width: 100vw !important;
+    max-height: 100vh !important;
+    z-index: 0 !important;
+    pointer-events: none !important;
+    opacity: 0.18 !important;
+    transform: translateZ(0) !important;
+    -webkit-transform: translateZ(0) !important;
+    backface-visibility: hidden !important;
+    -webkit-backface-visibility: hidden !important;
+    will-change: transform !important;
+  }
+
+  .background-svg svg {
+    position: absolute !important;
+    top: 0 !important;
+    left: 0 !important;
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: cover !important;
+    transform: translateZ(0) !important;
+    -webkit-transform: translateZ(0) !important;
+    backface-visibility: hidden !important;
+    -webkit-backface-visibility: hidden !important;
+    will-change: transform !important;
+  }
+
+  .home-container, .welcome-section {
+    padding: 8px !important;
+  }
+  .home-card, ion-card {
+    margin: 6px !important;
+    border-radius: 8px !important;
+  }
+  .home-title, ion-card-title {
+    font-size: 1.1rem !important;
+  }
+  .home-description, ion-card-content {
+    font-size: 0.9rem !important;
+    padding: 0 8px 12px !important;
+  }
+  .home-button, ion-button {
+    font-size: 0.95rem !important;
+    padding: 8px 12px !important;
+  }
+}
+
+.background-svg {
+  position: fixed !important;
+  top: 0 !important;
+  left: 0 !important;
+  width: 100vw !important;
+  height: 100vh !important;
+  min-width: 100vw !important;
+  min-height: 100vh !important;
+  max-width: 100vw !important;
+  max-height: 100vh !important;
+  z-index: 1 !important;
+  pointer-events: none !important;
+  opacity: 0.7 !important;
+  transform: translateZ(0) !important;
+  -webkit-transform: translateZ(0) !important;
+  backface-visibility: hidden !important;
+  -webkit-backface-visibility: hidden !important;
+  will-change: transform !important;
+}
+
+.background-svg svg {
+  position: absolute !important;
+  top: 0 !important;
+  left: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover !important;
+  transform: translateZ(0) !important;
+  -webkit-transform: translateZ(0) !important;
+  backface-visibility: hidden !important;
+  -webkit-backface-visibility: hidden !important;
+  will-change: transform !important;
+}
+
+html {
+  border: 8px solid orange !important;
+}

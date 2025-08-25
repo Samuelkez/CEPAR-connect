@@ -1,0 +1,146 @@
+.resumo-card {
+  margin: 16px;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.resumo-stats {
+  display: flex;
+  justify-content: space-around;
+  padding: 16px 0;
+}
+
+.stat-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.stat-item span {
+  font-size: 0.9rem;
+  color: #666;
+}
+
+.justificativa-item {
+  margin: 8px 16px;
+  border-radius: 8px;
+  --background: #ffffff;
+  --border-color: #e0e0e0;
+  --padding-start: 16px;
+  --padding-end: 16px;
+  --inner-padding-end: 0;
+}
+
+.justificativa-item h2 {
+  font-size: 1rem;
+  font-weight: 500;
+  color: #333;
+  margin: 0 0 4px 0;
+}
+
+.justificativa-item p {
+  font-size: 0.9rem;
+  color: #666;
+  margin: 0 0 8px 0;
+}
+
+.justificativa-meta {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.justificativa-textarea {
+  margin: 16px 0;
+  border: 1px solid var(--ion-color-medium);
+  border-radius: 8px;
+  padding: 8px;
+  min-height: 100px;
+}
+
+.nova-justificativa-btn {
+  margin: 16px;
+  --border-radius: 8px;
+  --background: #086c2c;
+  --background-activated: #064d1f;
+}
+
+ion-datetime {
+  margin: 16px 0;
+  border: 1px solid var(--ion-color-medium);
+  border-radius: 8px;
+  padding: 8px;
+}
+
+ion-select {
+  margin: 16px 0;
+  border: 1px solid var(--ion-color-medium);
+  border-radius: 8px;
+  padding: 8px;
+}
+
+ion-card {
+  margin: 16px;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+ion-card-header {
+  background-color: #f4f5f8;
+  border-radius: 12px 12px 0 0;
+}
+
+ion-card-title {
+  font-size: 1.2rem;
+  color: #333;
+  font-weight: 600;
+}
+
+ion-card-content {
+  padding: 16px;
+}
+
+ion-badge {
+  font-size: 0.8rem;
+  padding: 4px 8px;
+}
+
+@media (min-width: 768px) {
+  ion-card {
+    max-width: 800px;
+    margin: 16px auto;
+  }
+}
+
+@media (max-width: 600px) {
+  ion-card {
+    margin: 6px;
+    border-radius: 8px;
+  }
+  ion-card-header {
+    padding: 10px;
+  }
+  ion-card-title {
+    font-size: 1rem;
+    margin-top: 6px;
+  }
+  ion-card-content {
+    font-size: 0.85rem;
+    padding: 0 8px 12px;
+  }
+  ion-chip, ion-badge {
+    font-size: 0.85rem;
+    height: 22px;
+    padding: 0 8px;
+  }
+}
+
+ion-fab-button {
+  --background: #086c2c;
+  --background-activated: #064d1f;
+}
+
+ion-fab-button ion-icon {
+  color: white !important;
+}

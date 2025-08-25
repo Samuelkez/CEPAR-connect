@@ -1,0 +1,488 @@
+/* ===== ESTILOS GLOBAIS PARA O APLICATIVO ===== */
+
+/* Habilita o scroll em todas as telas exceto a inicial */
+ion-content {
+  --overflow: auto;
+}
+
+/* Exceção para a tela inicial */
+.home-content ion-content {
+  --overflow: hidden;
+}
+
+/* Ajustes para melhor experiência de scroll */
+ion-content::part(scroll) {
+  overflow-y: auto;
+}
+
+/* Ajustes para telas com conteúdo longo */
+ion-content::part(background) {
+  background: var(--ion-background-color);
+}
+
+/* ===== BACKGROUND DINÂMICO ===== */
+/* Removido o background padrão para permitir o background dinâmico personalizado */
+ion-page {
+  position: relative !important;
+}
+
+/* ===== SISTEMA DE MODAIS LIMPO E RESPONSIVO ===== */
+
+/* Estilo para todos os botões de fechar/cancelar em modais */
+.modal-close-button,
+ion-modal ion-button[slot="end"],
+ion-button[onClick*="setShowModal(false)"],
+ion-button[onClick*="limparFormulario"] {
+  --color: white;
+  --background: transparent;
+  --background-activated: rgba(255, 255, 255, 0.1);
+  --background-hover: rgba(255, 255, 255, 0.1);
+  --ripple-color: rgba(255, 255, 255, 0.1);
+}
+
+/* Estilo para a barra de ferramentas dos modais */
+ion-modal ion-toolbar {
+  --background: #086c2c;
+  --color: white;
+  --border-color: transparent;
+}
+
+/* Configuração base para todos os modais */
+ion-modal {
+  --height: auto;
+  --width: 96%;
+  --max-width: 320px;
+  --border-radius: 10px;
+  --backdrop-opacity: 0.4;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+/* Centralização e posicionamento do modal */
+ion-modal::part(content) {
+  position: relative;
+  top: 0;
+  left: 0;
+  transform: none;
+  margin: 0 auto;
+  max-height: 92vh;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: auto;
+}
+
+/* Backdrop do modal */
+ion-modal::part(backdrop) {
+  background: rgba(0, 0, 0, 0.4);
+}
+
+/* Conteúdo interno do modal */
+ion-modal ion-content {
+  --padding-start: 20px;
+  --padding-end: 20px;
+  --padding-top: 12px;
+  --padding-bottom: 12px;
+  flex: 1;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+/* Título do modal */
+ion-modal h2,
+ion-modal ion-title {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 10px;
+  text-align: center;
+  color: #333;
+}
+
+/* Itens do formulário */
+ion-modal ion-item {
+  padding-left: 8px;
+  padding-right: 8px;
+  margin-bottom: 2px;
+  min-height: 32px;
+}
+
+ion-modal ion-label {
+  font-weight: 500;
+  font-size: 12px;
+  color: #555;
+  margin-bottom: 2px;
+  margin-left: 4px;
+  margin-right: 4px;
+}
+
+/* Inputs e textareas */
+ion-input, ion-textarea {
+  --color: #000000;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+ion-input::part(native), ion-textarea::part(native) {
+  padding: 12px;
+}
+
+ion-input::part(placeholder), ion-textarea::part(placeholder) {
+  color: #808080;
+  font-style: italic;
+}
+
+ion-modal ion-input,
+ion-modal ion-textarea {
+  font-size: 13px;
+  --padding-start: 6px;
+  --padding-end: 6px;
+  --padding-top: 6px;
+  --padding-bottom: 6px;
+  border-radius: 8px;
+  background: #f8f9fa;
+  min-height: 28px;
+  margin-left: 4px;
+  margin-right: 4px;
+}
+
+/* Datetime picker */
+ion-modal ion-datetime {
+  width: 100%;
+  font-size: 13px;
+  border-radius: 8px;
+  background: #f8f9fa;
+  min-height: 32px;
+  max-height: 280px;
+  --calendar-day-size: 36px;
+  --calendar-day-margin: 0px;
+  --calendar-title-size: 14px;
+  --calendar-weekday-size: 12px;
+  padding: 8px;
+}
+
+/* Grid do calendário */
+ion-modal ion-datetime::part(calendar-body) {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(36px, 1fr));
+  justify-items: center;
+  align-items: center;
+  width: 100%;
+  padding: 0;
+  margin: 0;
+}
+
+/* Dias da semana */
+ion-modal ion-datetime::part(calendar-weekday) {
+  color: #666;
+  font-size: 12px;
+  text-transform: uppercase;
+  width: 36px;
+  height: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0;
+  padding: 0;
+}
+
+/* Dias do mês */
+ion-modal ion-datetime::part(calendar-day) {
+  width: 36px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0;
+  padding: 0;
+  font-size: 14px;
+  font-weight: 500;
+  color: #333;
+  background: transparent;
+  transition: all 0.2s ease;
+  border-radius: 50%;
+}
+
+/* Cabeçalho do calendário */
+ion-modal ion-datetime::part(calendar-header) {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 0;
+  margin-bottom: 8px;
+}
+
+/* Mês e ano */
+ion-modal ion-datetime::part(calendar-month-year) {
+  font-size: 16px;
+  font-weight: 600;
+  color: #333;
+  text-transform: capitalize;
+}
+
+/* Botões de navegação */
+ion-modal ion-datetime::part(calendar-next-button),
+ion-modal ion-datetime::part(calendar-previous-button) {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: #f0f0f0;
+  color: #666;
+  font-size: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Dia selecionado */
+ion-modal ion-datetime::part(calendar-day selected) {
+  background: #086c2c;
+  color: white;
+  font-weight: 600;
+}
+
+/* Dia atual */
+ion-modal ion-datetime::part(calendar-day today) {
+  border: 2px solid #086c2c;
+  color: #086c2c;
+  font-weight: 600;
+}
+
+/* Botões do modal */
+ion-modal .botoes-modal,
+ion-modal ion-button {
+  margin: 4px;
+  height: 36px;
+  font-size: 13px;
+  font-weight: 500;
+  --border-radius: 8px;
+  --padding-start: 12px;
+  --padding-end: 12px;
+}
+
+ion-modal ion-button {
+  --background: #086c2c;
+  --color: white;
+  --background-activated: #065a24;
+  --background-hover: #065a24;
+}
+
+ion-modal ion-button:last-child {
+  --background: #6c757d;
+  --color: white;
+  --background-activated: #5a6268;
+  --background-hover: #5a6268;
+}
+
+/* ===== RESPONSIVIDADE PARA MODAIS ===== */
+
+/* Tablets */
+@media (max-width: 768px) {
+  ion-modal ion-toolbar {
+    --min-height: 48px;
+  }
+  
+  ion-modal ion-title {
+    font-size: 18px;
+  }
+  
+  ion-modal ion-button {
+    height: 40px;
+    font-size: 14px;
+  }
+  
+  ion-modal {
+    --width: 90%;
+    --max-width: 400px;
+    --border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  ion-modal ion-content {
+    --padding-start: 16px;
+    --padding-end: 16px;
+    --padding-top: 16px;
+    --padding-bottom: 16px;
+  }
+  
+  ion-modal h2,
+  ion-modal ion-title {
+    font-size: 18px;
+    margin-bottom: 16px;
+  }
+  
+  ion-modal ion-item {
+    margin-bottom: 16px;
+  }
+  
+  ion-modal ion-button {
+    height: 44px;
+    font-size: 15px;
+  }
+}
+
+/* Celulares médios */
+@media (max-width: 480px) {
+  ion-modal {
+    --width: 94%;
+    --max-width: 360px;
+    --border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  ion-modal ion-content {
+    --padding-start: 14px;
+    --padding-end: 14px;
+    --padding-top: 14px;
+    --padding-bottom: 14px;
+  }
+  
+  ion-modal h2,
+  ion-modal ion-title {
+    font-size: 17px;
+    margin-bottom: 14px;
+  }
+  
+  ion-modal ion-item {
+    margin-bottom: 12px;
+  }
+  
+  ion-modal ion-label {
+    font-size: 13px;
+    margin-bottom: 6px;
+  }
+  
+  ion-modal ion-input,
+  ion-modal ion-textarea {
+    font-size: 15px;
+    --padding-start: 10px;
+    --padding-end: 10px;
+    --padding-top: 10px;
+    --padding-bottom: 10px;
+  }
+  
+  ion-modal ion-button {
+    height: 42px;
+    font-size: 14px;
+  }
+}
+
+/* Telas muito pequenas */
+@media (max-width: 320px) {
+  ion-modal {
+    --width: 96%;
+    --max-width: 280px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  ion-modal ion-content {
+    --padding-start: 12px;
+    --padding-end: 12px;
+    --padding-top: 12px;
+    --padding-bottom: 12px;
+  }
+  
+  ion-modal h2,
+  ion-modal ion-title {
+    font-size: 16px;
+    margin-bottom: 12px;
+  }
+  
+  ion-modal ion-item {
+    margin-bottom: 10px;
+  }
+  
+  ion-modal ion-label {
+    font-size: 12px;
+    margin-bottom: 4px;
+  }
+  
+  ion-modal ion-input,
+  ion-modal ion-textarea {
+    font-size: 14px;
+    --padding-start: 8px;
+    --padding-end: 8px;
+    --padding-top: 8px;
+    --padding-bottom: 8px;
+  }
+  
+  ion-modal ion-button {
+    height: 40px;
+    font-size: 13px;
+  }
+}
+
+/* ===== ESTILOS ESPECÍFICOS PARA LOGIN ===== */
+
+@media (max-width: 600px) {
+  .login-home-container {
+    padding: 0 !important;
+    margin: 0 !important;
+    min-height: 100dvh !important;
+    height: 100dvh !important;
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: center !important;
+  }
+  .login-logo {
+    width: 170px !important;
+    margin-bottom: 20px !important;
+    margin-top: 0 !important;
+  }
+  .login-home-options {
+    gap: 12px !important;
+    margin-top: 0 !important;
+    max-width: 95vw !important;
+    width: 100% !important;
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: center !important;
+  }
+  .icon-button {
+    width: 40px !important;
+    height: 40px !important;
+    margin-bottom: 2px !important;
+  }
+  .role-icon {
+    font-size: 20px !important;
+    width: 20px !important;
+    height: 20px !important;
+  }
+  .role-button {
+    font-size: 1rem !important;
+    font-weight: 600 !important;
+    letter-spacing: 1px !important;
+    text-transform: uppercase !important;
+    font-family: inherit !important;
+    padding: 6px 0 !important;
+    min-width: 0 !important;
+    max-width: 140px !important;
+    border-radius: 12px !important;
+    margin: 0 !important;
+  }
+}
+
+/* Força o ícone do botão flutuante (FAB) a ficar branco em todos os FABs */
+ion-fab-button ion-icon,
+ion-fab-button svg {
+  color: #fff !important;
+  fill: #fff !important;
+} 

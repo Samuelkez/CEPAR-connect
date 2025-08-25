@@ -1,0 +1,64 @@
+.notificacao-item {
+  background: #fff;
+  border-radius: 14px;
+  box-shadow: 0 2px 8px 0 rgba(60,60,60,0.07);
+  margin-bottom: 18px;
+  padding: 18px 24px 12px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  transition: box-shadow 0.2s;
+}
+
+.notificacao-item:hover {
+  box-shadow: 0 4px 16px 0 rgba(60,60,60,0.13);
+}
+
+.notificacao-conteudo {
+  flex: 1;
+}
+
+.notificacao-titulo {
+  font-weight: 700;
+  font-size: 17px;
+  color: #086c2c;
+  margin-bottom: 2px;
+}
+
+.notificacao-mensagem {
+  color: #444;
+  font-size: 15px;
+  margin-bottom: 6px;
+}
+
+.notificacao-data {
+  color: #888;
+  font-size: 13px;
+}
+
+.btn-apagar-notificacao {
+  background: none;
+  border: none;
+  outline: none;
+  cursor: pointer;
+  padding: 8px;
+  border-radius: 50%;
+  transition: background 0.2s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.btn-apagar-notificacao:hover {
+  background: #e53935;
+}
+
+.btn-apagar-notificacao .icon-lixeira {
+  color: #e53935;
+  font-size: 22px;
+  transition: color 0.2s;
+}
+
+.btn-apagar-notificacao:hover .icon-lixeira {
+  color: #fff;
+} 

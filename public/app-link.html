@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Link para Visualização - CEPAR Connect</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 20px;
+      text-align: center;
+    }
+    h1 {
+      color: #086c2c;
+    }
+    .container {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 20px;
+    }
+    .input-group {
+      width: 100%;
+      max-width: 500px;
+    }
+    input {
+      width: 100%;
+      padding: 10px;
+      margin: 10px 0;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+    }
+    button {
+      background-color: #086c2c;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 4px;
+      cursor: pointer;
+      font-size: 16px;
+    }
+    button:hover {
+      background-color: #064d1f;
+    }
+    .link-display {
+      margin-top: 20px;
+      padding: 15px;
+      background-color: #f5f5f5;
+      border-radius: 4px;
+      word-break: break-all;
+    }
+    .copy-btn {
+      margin-top: 10px;
+    }
+  </style>
+</head>
+<body>
+  <h1>Link para Visualização - CEPAR Connect</h1>
+  
+  <div class="container">
+    <div class="input-group">
+      <label for="app-url">URL do Aplicativo:</label>
+      <input type="text" id="app-url" placeholder="https://seu-app.com ou http://localhost:8100">
+    </div>
+    
+    <button id="generate-btn">Gerar Link</button>
+    
+    <div id="link-display" class="link-display" style="display: none;">
+      <p>Link para visualizar o aplicativo:</p>
+      <a id="app-link" href="#" target="_blank"></a>
+      <button id="copy-btn" class="copy-btn">Copiar Link</button>
+    </div>
+  </div>
+
+  <script>
+    document.getElementById('generate-btn').addEventListener('click', function() {
+      const appUrl = document.getElementById('app-url').value;
+      
+      if (!appUrl) {
+        alert('Por favor, insira uma URL válida.');
+        return;
+      }
+      
+      // Exibir o link
+      const linkDisplay = document.getElementById('link-display');
+      const appLink = document.getElementById('app-link');
+      
+      appLink.href = appUrl;
+      appLink.textContent = appUrl;
+      linkDisplay.style.display = 'block';
+    });
+    
+    document.getElementById('copy-btn').addEventListener('click', function() {
+      const appUrl = document.getElementById('app-url').value;
+      
+      // Copiar para a área de transferência
+      navigator.clipboard.writeText(appUrl).then(function() {
+        alert('Link copiado para a área de transferência!');
+      }, function(err) {
+        console.error('Erro ao copiar: ', err);
+        alert('Não foi possível copiar o link. Tente novamente.');
+      });
+    });
+  </script>
+</body>
+</html> 

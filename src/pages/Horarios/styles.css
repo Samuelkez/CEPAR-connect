@@ -1,0 +1,84 @@
+.turma-info {
+  margin: 16px;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.turma-info ion-card-title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 1.2rem;
+}
+
+.turma-info ion-icon {
+  font-size: 1.4rem;
+  color: #086c2c;
+}
+
+.turma-info p {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 8px 0;
+  color: var(--ion-color-medium);
+}
+
+ion-segment {
+  padding: 8px 16px;
+  background: var(--ion-color-light);
+}
+
+ion-segment-button {
+  --indicator-color: var(--ion-color-success);
+  --color-checked: var(--ion-color-success);
+}
+
+ion-item {
+  --padding-start: 0;
+  --inner-padding-end: 0;
+}
+
+ion-item h2 {
+  font-size: 1rem;
+  font-weight: 500;
+  color: #333;
+}
+
+ion-item p {
+  font-size: 0.9rem;
+  color: #666;
+}
+
+ion-item ion-icon {
+  margin-right: 4px;
+  color: #086c2c;
+}
+
+.intervalo {
+  --background: var(--ion-color-light);
+  opacity: 0.8;
+}
+
+.intervalo h2 {
+  color: var(--ion-color-warning);
+}
+
+ion-badge {
+  font-size: 0.8rem;
+  padding: 4px 8px;
+}
+
+ion-card {
+  margin: 10px;
+}
+
+ion-card-header {
+  background-color: #f4f5f8;
+}
+
+ion-card-title {
+  font-size: 1.2rem;
+  color: #333;
+  font-weight: 600;
+}

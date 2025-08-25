@@ -1,0 +1,35 @@
+{
+  "appId": "br.com.cepar.connect",
+  "appName": "CEPAR Connect",
+  "webDir": "build",
+  "bundledWebRuntime": false,
+  "plugins": {
+    "SplashScreen": {
+      "launchShowDuration": 3000,
+      "launchAutoHide": true,
+      "backgroundColor": "#007AFF",
+      "androidSplashResourceName": "splash",
+      "androidScaleType": "CENTER_CROP",
+      "showSpinner": false,
+      "androidSpinnerStyle": "large",
+      "iosSpinnerStyle": "small",
+      "spinnerColor": "#FFFFFF",
+      "splashFullScreen": true,
+      "splashImmersive": true
+    },
+    "FirebaseApp": {
+      "googleServicesFile": "android/app/google-services.json"
+    }
+  },
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "buildOptions": {
+      "keystorePath": "cepar-connect.keystore",
+      "keystorePassword": "ceparconnect",
+      "keystoreAlias": "ceparconnect",
+      "keystoreAliasPassword": "ceparconnect"
+    }
+  }
+} 

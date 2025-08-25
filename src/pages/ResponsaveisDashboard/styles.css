@@ -1,0 +1,89 @@
+ion-content {
+  --background: #000000;
+}
+
+.profile-section {
+  display: flex;
+  align-items: center;
+  padding: 20px;
+  background-color: #ffffff;
+  border-radius: 10px;
+  margin: 20px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.profile-photo {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  background-color: #f5f5f5;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 20px;
+}
+
+.photo-placeholder {
+  font-size: 40px;
+  color: #086c2c;
+}
+
+.profile-info {
+  flex: 1;
+}
+
+.student-name {
+  margin: 0;
+  font-size: 1.5rem;
+  color: #333;
+  font-weight: 600;
+}
+
+.student-ra {
+  margin: 5px 0;
+  font-size: 1.1rem;
+  color: #086c2c;
+  font-weight: 500;
+}
+
+.student-class {
+  margin: 5px 0 0;
+  font-size: 1.1rem;
+  color: #666;
+}
+
+.menu-grid {
+  padding: 20px;
+}
+
+.menu-item {
+  background-color: #ffffff;
+  border-radius: 10px;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  cursor: pointer;
+  transition: transform 0.2s;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.menu-item:hover {
+  transform: translateY(-5px);
+}
+
+.menu-icon {
+  font-size: 2rem;
+  color: #086c2c;
+  margin-bottom: 10px;
+}
+
+.menu-item p {
+  margin: 0;
+  font-size: 1rem;
+  color: #333;
+  font-weight: 500;
+}
